@@ -1,0 +1,5 @@
+package qwe
+
+func main() {
+
+}

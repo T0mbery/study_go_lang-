@@ -1,0 +1,17 @@
+{
+    "user": {
+        "name": "John Doe",
+        "age": 30,
+        "is_active": true,
+        "roles": ["admin", "user"],
+        "address": {
+            "street": "Main St",
+            "city": "New York",
+            "coordinates": [40.7128, -74.0060]
+        }
+    },
+    "metadata": {
+        "version": "1.0",
+        "tags": ["important", "test"]
+    }
+}
