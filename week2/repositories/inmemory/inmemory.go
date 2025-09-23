@@ -36,3 +36,14 @@ func (imur InMemoryUserRepo) DeleteByID(id string) error {
 	}
 	return fmt.Errorf("Error: User with id %s is absent", id)
 }
+
+func (imur InMemoryUserRepo) FindByRole(role int) []repositories.User {
+	users := make([]repositories.User, 0)
+	for _, v := range imur.Users {
+		if v.Role == role {
+			users = append(users, v)
+		}
+	}
+
+	return users
+}

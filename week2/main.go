@@ -33,9 +33,6 @@ func main() {
 	userRepo.Save(u1)
 	userRepo.Save(u2)
 
-	us1, _ := userRepo.FindByID("1")
-	fmt.Println("User: ", us1)
-
 	all_us := userRepo.FindAll()
 	fmt.Println("All users: ", all_us)
 
@@ -54,4 +51,7 @@ func main() {
 	printUser(userRepo, "1")
 	printUser(mockRepo, "2")
 	printUser(userRepo, "2")
+
+	users_by_role := userRepo.FindByRole(1)
+	fmt.Println("Users: ", users_by_role)
 }

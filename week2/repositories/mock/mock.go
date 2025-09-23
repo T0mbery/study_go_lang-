@@ -26,3 +26,8 @@ func (mur MockUserRepo) DeleteByID(id string) error {
 	slog.Info("User successfully deleted from DB", "id", id)
 	return nil
 }
+
+func (mur MockUserRepo) FindByRole(role int) []repositories.User {
+	slog.Info("Try get all users with role %d from DB", role)
+	return nil
+}

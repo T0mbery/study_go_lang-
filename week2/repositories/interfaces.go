@@ -15,4 +15,5 @@ type UserRepository interface {
 	FindByID(id string) (User, error)
 	FindAll() []User
 	DeleteByID(id string) error
+	FindByRole(role int) []User
 }
